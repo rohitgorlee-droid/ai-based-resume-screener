@@ -1,0 +1,5 @@
+We are looking for a Python Developer with experience in Machine Learning
+and Cloud Computing. The ideal candidate should have strong knowledge of
+Python, SQL, and AWS. Experience with data analysis, model building,
+and deploying ML models to production is a big plus. Good communication
+skills and ability to work in an agile team environment are required.

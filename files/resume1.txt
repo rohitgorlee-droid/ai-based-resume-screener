@@ -1,0 +1,6 @@
+John Doe
+Python Developer with 3 years of experience in Machine Learning and
+Cloud Computing. Skilled in Python, SQL, AWS, and building ML models
+for production deployment. Strong communication skills and experience
+working in agile teams. Familiar with data analysis using pandas and
+scikit-learn.

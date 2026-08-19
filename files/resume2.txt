@@ -1,0 +1,4 @@
+Jane Smith
+Frontend Developer with expertise in JavaScript, React, and CSS.
+Some exposure to Python for scripting tasks. Worked on a few data
+visualization dashboards. Good communication and teamwork skills.
